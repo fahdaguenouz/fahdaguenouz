@@ -8,8 +8,8 @@
   "transcript_path": "/home/faguenouz/.claude/projects/-home-faguenouz-Desktop-fahdaguenouz/63cc106c-11eb-4bee-8df7-17fa47ff0c9e.jsonl",
   "git_head": "f430fc9",
   "git_dirty": true,
-  "event_count": 0,
-  "current_turn": 1,
+  "event_count": 9,
+  "current_turn": 2,
   "config": {
     "log_dir": ".vibe-learn"
   }
