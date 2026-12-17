@@ -1,15 +1,15 @@
 {
-  "session_id": "d43ef249-15ee-44ed-9398-66f202186443",
-  "started_at": "2026-12-17T17:03:02Z",
+  "session_id": "63cc106c-11eb-4bee-8df7-17fa47ff0c9e",
+  "started_at": "2026-12-17T17:39:02Z",
   "harness": "claude-code",
-  "harness_version": null,
-  "model": null,
+  "harness_version": "2.1.351",
+  "model": "claude-opus-4-6",
   "effort": null,
-  "transcript_path": "/home/faguenouz/.claude/projects/-home-faguenouz-Desktop-fahdaguenouz/d43ef249-15ee-44ed-9398-66f202186443.jsonl",
-  "git_head": "b3359be",
-  "git_dirty": false,
-  "event_count": 25,
-  "current_turn": 3,
+  "transcript_path": "/home/faguenouz/.claude/projects/-home-faguenouz-Desktop-fahdaguenouz/63cc106c-11eb-4bee-8df7-17fa47ff0c9e.jsonl",
+  "git_head": "f430fc9",
+  "git_dirty": true,
+  "event_count": 0,
+  "current_turn": 1,
   "config": {
     "log_dir": ".vibe-learn"
   }
