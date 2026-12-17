@@ -1,14 +1,6 @@
 ⏸ vibe-learn — what just happened:
-Goal: even after  i pushed it still the old one displayed in the github page when you enter my profile in the image i think
+Goal: can you highligh the ransomware lab project also
 
-  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/info-card.svg
-  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/info-card.svg
-  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/info-card.svg
-  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/info-card.svg
-  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/info-card.svg
-  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/info-card.svg
-  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/info-card.svg
-  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/info-card.svg
-  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/info-card.svg
+  ✦ Edited /home/faguenouz/Desktop/fahdaguenouz/README.md
 
  /vibe-learn:learn [question]  ·  /vibe-learn:digest  ·  /vibe-learn:quiz  ·  vibe-learn briefing

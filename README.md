@@ -192,6 +192,19 @@
 <p align="center"><samp>Bug bounty methodology, notes & resources</samp></p>
 </td>
 </tr>
+<tr>
+<td width="50%">
+<h3 align="center">ransomware-lab</h3>
+<p align="center">
+<a href="https://github.com/fahdaguenouz/ransomware-lab">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=fahdaguenouz&repo=ransomware-lab&theme=onedark" />
+</a>
+</p>
+<p align="center"><samp>Ransomware analysis & simulation lab for malware research and defense</samp></p>
+</td>
+<td width="50%">
+</td>
+</tr>
 </table>
 
 <hr>
