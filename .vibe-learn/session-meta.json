@@ -1,0 +1,16 @@
+{
+  "session_id": "d43ef249-15ee-44ed-9398-66f202186443",
+  "started_at": "2026-12-17T17:03:02Z",
+  "harness": "claude-code",
+  "harness_version": null,
+  "model": null,
+  "effort": null,
+  "transcript_path": "/home/faguenouz/.claude/projects/-home-faguenouz-Desktop-fahdaguenouz/d43ef249-15ee-44ed-9398-66f202186443.jsonl",
+  "git_head": "b3359be",
+  "git_dirty": false,
+  "event_count": 25,
+  "current_turn": 3,
+  "config": {
+    "log_dir": ".vibe-learn"
+  }
+}
